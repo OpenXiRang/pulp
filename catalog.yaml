@@ -1,0 +1,7 @@
+ecosystem: pulp
+platforms:
+  - { name: pulpino, protocol: apb }
+  - { name: pulpissimo, protocol: obi }
+  - { name: snitch, protocol: regbus }
+  - { name: cv32e40p, protocol: obi, xirang_repo: cv32e40p }
+  - { name: redmule, protocol: obi }
